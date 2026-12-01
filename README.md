@@ -2,6 +2,9 @@
 
 ![PCB revision](https://img.shields.io/badge/PCB-V0.0.3-blue)
 ![Enclosure revision](https://img.shields.io/badge/Enclosure-V0.0.1-green)
+[![KiCad](https://img.shields.io/badge/EDA-KiCad-blue?logo=kicad)](https://www.kicad.org/)
+[![Fusion 360](https://img.shields.io/badge/CAD-Fusion%20360-orange)](https://www.autodesk.com/products/fusion-360/)
+[![ESP32](https://img.shields.io/badge/MCU-ESP32-E7352C?logo=espressif)](https://www.espressif.com/en/products/socs/esp32)
 
 > **Prototype status:** PCB V0.0.3 is conditionally ready for **bare-board prototype fabrication only**, pending the PCB manufacturer's acceptance of the review package and specified tolerances. This is not production approval and does not authorize assembly, mains connection, or operation. The enclosure has passed the reported CAD checks but still requires physical component-fit verification; no enclosure has been printed or assembled.
 
@@ -69,18 +72,20 @@ This repository combines both hardware design packages under one unified structu
 
 ## System Architecture
 
-```text
-  230 VAC Mains (J1)
-     │
-     ├──► [F1 Holder + RV1 MOV] ──► [HLK-5M05 5V/1A] ──► [D5 + C1 + D4 TVS] ──► [SW1 (5V)] ──► 5V Rail
-     │                                                                                            │
-     │    (External tap required)                                                                 ▼
-     └──► [External PZEM-004T + CT] ◄═════════ J9 (UART TTL: GPIO16/17 + Q4 + R24/R25) ═════► [ESP32]
-                                                                                                  │
-          [16x2 LCD (PCF8574)] ◄══════════════ J7 (5V I2C via Q5/Q6 Level Shifter) ═══════════┤
-          [DS3231 RTC (0x68)]  ◄══════════════ J8 (3.3V I2C: GPIO21/22) ══════════════════════┤
-                                                                                                  │
-          [External Contactor Coils] ◄── J4/J5/J6 (Dry Contacts: NC/COM/NO) ◄── [K1..K3] ◄── [PC817 + ZVN4424A] (GPIO25/26/27)
+```mermaid
+flowchart LR
+    AC["AC input J1"] --> PROTECT["F1 holder + RV1 MOV"]
+    PROTECT --> PSU["HLK-5M05 supply"]
+    PSU --> RAIL["5 V rail: D5, C1, D4, SW1"]
+    RAIL --> ESP["Removable ESP32 DevKit"]
+    ESP -->|"GPIO25/26/27"| DRIVERS["PC817 + MOSFET drivers"]
+    DRIVERS --> COILS["K1–K3 relay coils"]
+    COILS --> CONTACTS["K1–K3 dry contacts: J4–J6"]
+    CONTACTS --> EXTCOILS["External separately powered coils"]
+    ESP <-->|"J9 UART, GPIO16/17"| PZEM["PZEM-004T TTL"]
+    PZEM -. "external voltage tap and CT" .-> MEASURE["AC measurement circuit"]
+    ESP <-->|"J7, 5 V I²C via level shifters"| LCD["16×2 LCD"]
+    ESP <-->|"J8, 3.3 V I²C"| RTC["DS3231 RTC"]
 ```
 
 ---
@@ -91,6 +96,8 @@ This repository combines both hardware design packages under one unified structu
 SPARKBOX-LABS-ESP32-3-Channel-Relay-Controller/
 ├── .gitignore
 ├── README.md
+├── assets/
+│   └── social-preview.png
 ├── PCB/                                                # PCB V0.0.3 (SB-REL3-PCB)
 │   ├── README.md
 │   ├── VERSION_INFO.md
@@ -230,9 +237,20 @@ SPARKBOX-LABS-ESP32-3-Channel-Relay-Controller/
 
 ---
 
+## Project Development Roadmap
+
+1. **Bare-board prototype:** obtain manufacturer acceptance of the Gerber ZIP, finished-hole tolerance, and routed slots; then inspect the fabricated boards.
+2. **First-article checks:** verify real component/module fit and perform qualified, isolated low-voltage electrical tests before considering an assembled prototype.
+3. **Enclosure fit:** print the three gauges, measure the actual LCD/RTC/PZEM and inserts, then revise the enclosure only if measurements require it.
+4. **System review:** close the external coil, suppression, protection, thermal, and qualified mains-review items before any energized system use.
+
+Firmware source is not included in this repository; no firmware implementation or test status is claimed.
+
+---
+
 ## License
 
 **License pending owner selection.**  
-No open-source or proprietary license has been applied to this repository yet. Please contact the repository owner for licensing terms prior to redistribution or commercial use.
+No open-source or proprietary license has been applied to this repository. Public visibility does not grant permission to reuse, modify, or redistribute the designs; contact the repository owner for licensing terms.
 
-Third-party datasheet copies were excluded; official source links are listed in [PCB/Documentation/References.md](PCB/Documentation/References.md). Before making the repository public, confirm redistribution rights for any vendor-derived geometry embedded in the CAD files.
+Third-party datasheet copies were excluded; official source links are listed in [PCB/Documentation/References.md](PCB/Documentation/References.md). Redistribution permissions for any vendor-derived geometry embedded in the CAD files have not been independently confirmed.
