@@ -1,5 +1,6 @@
 # SPARKBOX LABS — ESP32 3-Channel Relay Controller
 
+[![License: CERN-OHL-S-2.0](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue)](LICENSE)
 ![PCB revision](https://img.shields.io/badge/PCB-V0.0.3-blue)
 ![Enclosure revision](https://img.shields.io/badge/Enclosure-V0.0.1-green)
 [![KiCad](https://img.shields.io/badge/EDA-KiCad-blue?logo=kicad)](https://www.kicad.org/)
@@ -95,7 +96,10 @@ flowchart LR
 ```text
 SPARKBOX-LABS-ESP32-3-Channel-Relay-Controller/
 ├── .gitignore
+├── COPYRIGHT.md
+├── LICENSE
 ├── README.md
+├── THIRD_PARTY_NOTICES.md
 ├── assets/
 │   └── social-preview.png
 ├── PCB/                                                # PCB V0.0.3 (SB-REL3-PCB)
@@ -248,9 +252,12 @@ Firmware source is not included in this repository; no firmware implementation o
 
 ---
 
-## License
+## License and Brand
 
-**License pending owner selection.**  
-No open-source or proprietary license has been applied to this repository. Public visibility does not grant permission to reuse, modify, or redistribute the designs; contact the repository owner for licensing terms.
+Original SPARKBOX LABS hardware design material identified in [COPYRIGHT.md](COPYRIGHT.md) is licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)](LICENSE). The license permits personal and commercial use subject to its conditions. When conveying covered products or modified covered source, follow the applicable Complete Source, Source Location, notice, and licensing requirements in the license.
 
-Third-party datasheet copies were excluded; official source links are listed in [PCB/Documentation/References.md](PCB/Documentation/References.md). Redistribution permissions for any vendor-derived geometry embedded in the CAD files have not been independently confirmed.
+Third-party material is not relicensed; its existing terms remain applicable. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for identified embedded KiCad 3D models and their license.
+
+The Covered Source and products are provided without warranty under the license. Licensing does not constitute manufacturing approval, electrical certification, or approval for mains use; see the prototype status and safety limitations above.
+
+The license does not grant unrestricted rights to SPARKBOX LABS branding or permission to imply endorsement or affiliation. No claim is made that SPARKBOX LABS is a registered trademark.
