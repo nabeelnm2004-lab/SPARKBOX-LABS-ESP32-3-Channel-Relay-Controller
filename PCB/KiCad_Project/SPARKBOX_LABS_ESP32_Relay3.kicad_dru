@@ -1,0 +1,11 @@
+(version 1)
+# SPARKBOX LABS ESP32 Relay3 - mains (230 VAC) spacing rules. Engineering values, not a certified safety assessment.
+(rule "Mains to low voltage: clearance"
+  (constraint clearance (min 3.5mm))
+  (condition "(A.NetClass == 'Mains' || A.NetClass == 'Relay_Load') && B.NetClass != 'Mains' && B.NetClass != 'Relay_Load'"))
+(rule "Mains to low voltage: creepage"
+  (constraint creepage (min 6mm))
+  (condition "(A.NetClass == 'Mains' || A.NetClass == 'Relay_Load') && B.NetClass != 'Mains' && B.NetClass != 'Relay_Load'"))
+(rule "Mains copper to board edge and isolation slots"
+  (constraint edge_clearance (min 1mm))
+  (condition "A.NetClass == 'Mains' || A.NetClass == 'Relay_Load'"))

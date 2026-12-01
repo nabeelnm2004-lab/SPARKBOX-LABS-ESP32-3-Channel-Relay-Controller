@@ -1,0 +1,32 @@
+﻿References,Quantity,Value,Manufacturer,MPN,Footprint,Assembly and qualification note
+C1,1,220uF 16V,Panasonic,EEU-FR1C221,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,Stock and lot not confirmed
+"C2, C3, C4, C5, C6",5,100nF,KEMET,C322C104K5R5TA,SPARKBOX_REL3:C_KEMET_C322_P5.00mm,Stock and lot not confirmed
+"D1, D2, D3",3,1N4007,onsemi,1N4007,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Stock and lot not confirmed
+D4,1,P6KE6.8A,Littelfuse,P6KE6.8A,Diode_THT:D_DO-15_P12.70mm_Horizontal,Stock and lot not confirmed
+D5,1,1N5819,onsemi,1N5819,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Stock and lot not confirmed
+F1,1,T1A 250V TR5,Littelfuse,56000001009,Fuse:Fuseholder_TR5_Littelfuse_No560_No460,Holder only; separately procure and coordinate time-lag fuse.
+J1,1,"AC IN L,N",Phoenix Contact,1715721,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Stock and lot not confirmed
+J2,1,ESP32 DevKitC J2 (left row),Samtec,SSW-119-01-T-S,Connector_PinSocket_2.54mm:PinSocket_1x19_P2.54mm_Vertical,Stock and lot not confirmed
+J3,1,ESP32 DevKitC J3 (right row),Samtec,SSW-119-01-T-S,Connector_PinSocket_2.54mm:PinSocket_1x19_P2.54mm_Vertical,Stock and lot not confirmed
+J4,1,RELAY1 NO/COM/NC,Phoenix Contact,1715734,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",Stock and lot not confirmed
+J5,1,RELAY2 NO/COM/NC,Phoenix Contact,1715734,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",Stock and lot not confirmed
+J6,1,RELAY3 NO/COM/NC,Phoenix Contact,1715734,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",Stock and lot not confirmed
+J7,1,DISPLAY I2C (5 V),Wurth Elektronik,61300821121,Connector_SPARKBOX:PinHeader_2x04_P2.54mm_Vertical_Wurth61300821121_D1.20,"Wurth dual 2x4, 2.54 mm. Specify finished hole 1.20 +/- 0.05 mm."
+J8,1,RTC DS3231 (3.3 V),Wurth Elektronik,61300821121,Connector_SPARKBOX:PinHeader_2x04_P2.54mm_Vertical_Wurth61300821121_D1.20,"Wurth dual 2x4, 2.54 mm. Specify finished hole 1.20 +/- 0.05 mm."
+J9,1,PZEM-004T TTL (5 V),Wurth Elektronik,61300821121,Connector_SPARKBOX:PinHeader_2x04_P2.54mm_Vertical_Wurth61300821121_D1.20,"Wurth dual 2x4, 2.54 mm. Specify finished hole 1.20 +/- 0.05 mm."
+"K1, K2, K3",3,SRD-05VDC-SL-C,Songle,SRD-05VDC-SL-C,SPARKBOX_REL3:Relay_SPDT_SRD-05VDC-SL-C_SlotSilk,External coils only. No 230 VAC pilot-duty approval; match actual coil make/break ratings.
+"LED1, LED2, LED3",3,RED,Kingbright,WP710A10ID,LED_THT:LED_D3.0mm,Stock and lot not confirmed
+LED4,1,GREEN,Kingbright,WP710A10SGD,LED_THT:LED_D3.0mm,Stock and lot not confirmed
+PS1,1,HLK-5M05,Hi-Link,HLK-5M05,Converter_ACDC:Converter_ACDC_Hi-Link_HLK-5Mxx,Stock and lot not confirmed
+"Q1, Q2, Q3, Q5, Q6",5,ZVN4424ASTZ,Diodes Incorporated,ZVN4424ASTZ,Package_TO_SOT_THT:TO-92_Inline_Wide,Stock and lot not confirmed
+Q4,1,BC337-40,onsemi,BC337-40,Package_TO_SOT_THT:TO-92_Inline_Wide,Stock and lot not confirmed
+"R1, R6, R11",3,180,Yageo,MFR-25FBF52-180R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+"R2, R4, R7, R9, R12, R14, R16, R17, R18, R19, R24",11,10k,Yageo,MFR-25FBF52-10K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+"R3, R5, R8, R10, R13, R15, R22",7,1k,Yageo,MFR-25FBF52-1K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+"R20, R23",2,4.7k,Yageo,MFR-25FBF52-4K7,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+R21,1,470,Yageo,MFR-25FBF52-470R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+R25,1,18k,Yageo,MFR-25FBF52-18K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,Stock and lot not confirmed
+RV1,1,10D561K,TDK EPCOS,B72210S0351K101,SPARKBOX_REL3:RV_Disc_D12mm_W6.1mm_P7.5mm_Drill1.1mm,Stock and lot not confirmed
+SW1,1,PWR SW (latching),CW Industries,GPTS203211B,Button_Switch_THT:SW_CW_GPTS203211B,Stock and lot not confirmed
+"U1, U2, U3",3,PC817,Sharp,PC817X2NSZ9F,Package_DIP:DIP-4_W7.62mm,Stock and lot not confirmed
+F1 insert,1,T1A 250 V TR5 candidate,Littelfuse,37211000411,Plugs into F1,Not approved for unspecified installation fault current; does not protect external coils.

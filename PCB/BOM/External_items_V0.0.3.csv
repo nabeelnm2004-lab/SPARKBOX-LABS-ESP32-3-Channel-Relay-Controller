@@ -1,0 +1,9 @@
+﻿Item,Quantity,Requirement,Verification status
+Removable ESP32-WROOM DevKitC V4,1,"38 pin, 25.40 mm row centers. Detached-only USB programming.",Confirm actual WROOM marking before applying WROOM-32E peak specification.
+16x2 LCD with PCF8574 I2C backpack,1,"5 V, J7: GND/VCC/SDA/SCL; 50 mA supply allowance",Confirmed type; measure max backlight current and inspect A0-A2.
+DS3231 RTC breakout,1,3.3 V I2C; check pull-ups and coin-cell charging,RTC IC address 0x68; breakout current/pull-ups not measured.
+PZEM-004T 100 A with external CT,1,External AC sensing; J9 TTL signal-mapped cable,V4 OEM reference checked; confirm delivered revision and logic levels.
+External contactor or power relay,Up to 3,"Specify full part/coil code, AC/DC, voltage, frequency, pickup/inrush and sealed demand",NOT SELECTED. No assumed coil current or approved pilot rating.
+External coil suppression,Per selected coil,Use matched manufacturer accessory unless correct suppression is already integral,NOT SELECTED. Do not order or fit a generic suppressor.
+External coil circuit protection and wiring,Per circuit,Coordinate with installed supply and fault level; PCB F1 does not protect these circuits,NOT SELECTED. Qualified installation review required.
+Insulating mounting hardware,4,M3 for 3.2 mm NPTH,"Enclosure, accessibility and screw envelope not physically checked."

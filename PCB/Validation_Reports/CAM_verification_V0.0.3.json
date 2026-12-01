@@ -1,0 +1,85 @@
+{
+  "version": "V0.0.3",
+  "file_matches": {
+    "SPARKBOX_LABS_ESP32_Relay3-B_Cu.gbl": true,
+    "SPARKBOX_LABS_ESP32_Relay3-B_Mask.gbs": true,
+    "SPARKBOX_LABS_ESP32_Relay3-B_Silkscreen.gbo": true,
+    "SPARKBOX_LABS_ESP32_Relay3-Edge_Cuts.gm1": true,
+    "SPARKBOX_LABS_ESP32_Relay3-F_Cu.gtl": true,
+    "SPARKBOX_LABS_ESP32_Relay3-F_Mask.gts": true,
+    "SPARKBOX_LABS_ESP32_Relay3-F_Silkscreen.gto": true,
+    "SPARKBOX_LABS_ESP32_Relay3-job.gbrjob": true,
+    "SPARKBOX_LABS_ESP32_Relay3-NPTH.drl": true,
+    "SPARKBOX_LABS_ESP32_Relay3-PTH.drl": true
+  },
+  "normalization": "creation timestamps only",
+  "source_schematic_sha256": "8fd852adc4ff9660fb4bb6bc7353631d329e1fa26a50f73f21f1556f1d100918",
+  "source_board_sha256": "080d97b528a454ac0114762a52c1682dc89b11cebaaca7e45e22d58eccaf030b",
+  "zip_sha256": "b0abf39e9d7afd0883f59d8ebafc6b1dfe2895e282d807e83614a0d6e3021a5f",
+  "nc_hole_positions_diameters_and_plating_match": true,
+  "drills": {
+    "PTH": 211,
+    "NPTH": 4
+  },
+  "drill_diameters_mm": {
+    "0.4": 3,
+    "0.8": 92,
+    "0.9": 8,
+    "1.0": 50,
+    "1.1": 10,
+    "1.2": 28,
+    "1.3": 20,
+    "3.2": 4
+  },
+  "all_24_module_header_holes_mm": 1.2,
+  "profile_loops": 7,
+  "slot_arc_radius_mm": 0.5,
+  "outline_mm": [
+    100,
+    100
+  ],
+  "endpoint_boxes_mm": [
+    [
+      50.0,
+      45.0,
+      150.0,
+      145.0
+    ],
+    [
+      116.3,
+      77.4,
+      126.3,
+      78.4
+    ],
+    [
+      116.3,
+      83.6,
+      126.3,
+      84.6
+    ],
+    [
+      116.3,
+      95.18,
+      126.3,
+      96.18
+    ],
+    [
+      116.3,
+      101.38,
+      126.3,
+      102.38
+    ],
+    [
+      116.3,
+      112.96,
+      126.3,
+      113.96
+    ],
+    [
+      116.3,
+      119.16,
+      126.3,
+      120.16
+    ]
+  ]
+}

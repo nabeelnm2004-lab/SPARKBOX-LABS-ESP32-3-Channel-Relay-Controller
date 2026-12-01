@@ -1,0 +1,19 @@
+﻿Item,Qty,Part,Size / specification,Where used,Status
+1,1,Enclosure body (printed),"134.8 x 148.8 x 46.5 mm, PETG, SB-REL3-ENC-01","Base, wall side",CAD verified
+2,1,Enclosure lid (printed),"134.8 x 148.8 x 3.0 mm plate, 28.9 mm deep with posts, PETG, SB-REL3-ENC-02",Front panel,CAD verified
+3,4,Light pipe (printed),"4.0 mm dia x 30.6 mm, 6 mm flange, CLEAR PETG, SB-REL3-ENC-03","CH1, CH2, CH3, PWR",CAD verified
+4,1,Switch plunger (printed),"6.0 mm button, 9.0 mm body, 33.0 mm long, PETG, SB-REL3-ENC-04",SW1 actuator,CAD verified
+5,1,RTC bracket (printed),"38.6 x 39.0 x 2.0 mm, PETG, SB-REL3-ENC-05",Holds DS3231 on lid,RTC size UNVERIFIED
+6,2,PZEM clamp (printed),"10.0 x 10.3 x 3.0 mm, PETG, SB-REL3-ENC-06",Holds PZEM-004T in bay,PZEM size UNVERIFIED
+7,12,Heat-set insert M3,"Brass, 4.0 mm long, about 4.2-4.6 mm OD, for 4.0 mm printed hole","4 lid bosses, 4 PCB standoffs, 2 PZEM bosses, 2 RTC bosses",Check fit with Gauge A
+8,4,Heat-set insert M2.5,"Brass, 4.0 mm long, about 3.5 mm OD, for 3.2 mm printed hole",LCD posts,Check fit with Gauge A
+9,4,Screw M3 x 10 countersunk,"Stainless, 90 degree head (ISO 10642 or DIN 965)",Lid to body,CAD verified
+10,6,"Screw M3 x 6 pan head, NYLON","Polyamide, insulating","4 main PCB, 2 PZEM clamps",CAD verified
+11,2,Screw M3 x 6 pan head,Steel or nylon,RTC bracket,CAD verified
+12,4,Screw M2.5 x 6 pan head,Steel,LCD to lid posts,LCD hole size UNVERIFIED
+13,3,Wall screw 4 mm x 30-40 mm pan head + wall plug,"Head 8.5 mm dia max, 3.4 mm high max","2 keyholes, 1 locking screw",Choose plug for the wall type
+14,5,Cable tie,"2.5 mm wide, 100 mm long",Strain relief on the five pedestals,CAD verified
+15,4,Rubber grommet (optional),"For 9.5 mm panel hole, about 6.4 mm bore","AC IN, CH1, CH2, CH3 entries",Optional
+16,1,Rubber grommet (optional),For 7.0 mm panel hole,CT entry,Optional
+17,8,Jumper wire female-female,"2.54 mm Dupont, 200 mm","4 for LCD (J7), 4 for RTC (J8)",Check pin order against PCB README
+18,1,PZEM TTL cable,"4-wire cable supplied with the PZEM, 150 mm or longer",PZEM to J9,Length UNVERIFIED

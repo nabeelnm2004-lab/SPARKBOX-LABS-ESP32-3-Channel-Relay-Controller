@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SPARKBOX_REL3") (type "KiCad") (uri "${KIPRJMOD}/SPARKBOX_REL3.pretty") (options "") (descr "Project footprints")) (lib (name "Connector_SPARKBOX") (type "KiCad") (uri "${KIPRJMOD}/Connector_SPARKBOX.pretty") (options "") (descr "Part-specific through-hole connector land patterns")))

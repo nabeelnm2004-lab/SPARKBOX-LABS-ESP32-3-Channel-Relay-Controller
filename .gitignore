@@ -1,0 +1,38 @@
+# KiCad temporary, lock, and local preference files
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+_autosave-*
+*.bak
+*.bck
+*.net
+fp-info-cache
+
+# Autodesk Fusion / CAD temporary files
+*.f3d.bak
+*.tmp
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.p12
+*.pfx
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
